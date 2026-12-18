@@ -1,0 +1,16 @@
+# Secrets & Environment files
+secrets/
+*.env
+*.pem
+id_rsa*
+
+# Terraform state & cache
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+# Local backups & artifacts
+backups/
+artifacts/
+*.tar.gz
